@@ -37,7 +37,7 @@ You can use your own implementation of `RowBloom\RowBloom\Interpolators\Interpol
 
 Check the [Support page](https://github.com/row-bloom/row-bloom/wiki/Support) for more details.
 
-## Security
+## Security ⚠️
 
 Make sure to choose the right driver for your application, especially if it's going to be publicly accessible. If you let users send `PHP` templates to your server, they can potentially do anything with it. In such cases, using `Twig` templates might be a safer option for untrusted users.
 
