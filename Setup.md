@@ -15,8 +15,8 @@ Call at the entry point of your application:
 ```php
 use RowBloom\RowBloom\RowBloomServiceProvider;
 
-app()->make(RowBloomServiceProvider::class)->register();
-app()->make(RowBloomServiceProvider::class)->boot();
+app()->get(RowBloomServiceProvider::class)->register();
+app()->get(RowBloomServiceProvider::class)->boot();
 ```
 
 ### In Laravel

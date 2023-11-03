@@ -1,6 +1,8 @@
 ## Listing support
 
-When I was building an application to consume this library, I found it useful to get lists of what is supported by `RowBloom` as drivers, file extensions, and options per rendering driver... So here comes `RowBloom\RowBloom\Support` class.
+Taking into consideration the possibility of using the library for building and API exposing the capabilities of the application we the `RowBloom\RowBloom\Support` class.
+
+The `Support` class will help you list all what is supported as a driver, option and data location.
 
 ```php
 use RowBloom\RowBloom\Support;
@@ -15,8 +17,6 @@ $support->getRendererDrivers();
 $support->getSupportedTableFileExtensions();
 
 $support->getRendererOptionsSupport('driverName');
-
-// ...
 ```
 
 ## Registering additional drivers

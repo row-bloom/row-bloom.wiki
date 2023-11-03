@@ -42,3 +42,5 @@ The main options are the ones offered by the browser print UI.
 |                       |                 |          |      |      |                          |
 
 ## Extending
+
+Implement `RowBloom\RowBloom\Renderers\RendererContract`. Check [Support page](https://github.com/row-bloom/row-bloom/wiki/Support) for more details
