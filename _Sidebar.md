@@ -1,5 +1,7 @@
 # Row bloom
 
+![logo](./logo.jpeg)
+
 ## Docs
 
 - [Home](https://github.com/row-bloom/row-bloom/wiki/)
