@@ -21,6 +21,8 @@ app()->get(RowBloomServiceProvider::class)->boot();
 
 ### In Laravel
 
+Go to `app\Providers\AppServiceProvider.php` and add the following code inside of `register` and `boot` methods.
+
 ```php
 <?php
 
@@ -49,5 +51,4 @@ class AppServiceProvider extends ServiceProvider
         $support->registerInterpolatorDriver(TwigInterpolator::NAME, TwigInterpolator::class);
     }
 }
-
 ```

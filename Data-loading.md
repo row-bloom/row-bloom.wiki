@@ -24,7 +24,7 @@ $rowBloom->addTable(Table::fromArray([
 
 ### 2. `addTableLocation`
 
-A table location is string that identifies a data resource. `addTableLocation` accepts both `string` and `RowBloom\RowBloom\Types\TableLocation` types as input.
+A table location is a string that identifies a data resource. `addTableLocation` accepts both `string` and `RowBloom\RowBloom\Types\TableLocation` types as input.
 
 ```php
 $rowBloom->addTableLocation('~/foo.json');
@@ -33,11 +33,10 @@ $rowBloom->addTableLocation('~/foo.json');
 ```php
 use RowBloom\RowBloom\Types\TableLocation;
 
-$rowBloom->addTable(TableLocation::make('/var/downloads/x-data'));
+$rowBloom->addTable(TableLocation::make('/var/downloads/x_data'));
 ```
 
 > A driver will be picked automatically for each table location.
-
 
 ## Available drivers
 
