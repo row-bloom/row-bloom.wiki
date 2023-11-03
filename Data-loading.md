@@ -1,14 +1,10 @@
-# Usage
-
-## Table location
-
-# Available drivers
-
-# Extending
+## Usage
 
 Provide data using `addTable` or `addTableLocation` (A driver will be picked automatically for each table location).
 
-Available drivers:
+### Table location
+
+## Available drivers
 
 - [Spreadsheet](https://github.com/row-bloom/spreadsheet-data-loader).
 - JSON.
@@ -17,3 +13,5 @@ Available drivers:
 - Db (todo).
 
 The officially supported file extensions are: `xlsx`, `xls`, `xml`, `ods`, `slk`, `gnumeric`, `html`, `csv`, `json`.
+
+## Extending
