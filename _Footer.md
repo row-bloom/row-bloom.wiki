@@ -1,3 +1,3 @@
 ```
-composer i row-bloom/row-bloom
+composer require row-bloom/row-bloom
 ```
