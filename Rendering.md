@@ -63,7 +63,7 @@ We focus on the options that are available in the browser print UI.
 | `metadataSubject`     | `string`        | `null`   | ❌   | ✔️ | ❌                       |
 | `metadataKeywords`    | `string`        | `null`   | ❌   | ✔️ | ❌                       |
 
-To set options either call `overrideOptions` to set a new `Options` object or `tapOptions` to access the internal `Options` object in fluent way.
+To set options either call `overrideOptions` to set a new `Options` object or `tapOptions` to access the internal `Options` object in a fluent way.
 
 ```php
 use RowBloom\RowBloom\Options;
