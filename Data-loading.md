@@ -52,4 +52,10 @@ The officially supported file extensions are: `xlsx`, `xls`, `xml`, `ods`, `slk`
 
 ## Extending
 
-Implement `RowBloom\RowBloom\DataLoaders\DataLoaderContract`. Check [Support page](https://github.com/row-bloom/row-bloom/wiki/Support) for more details
+Implement `RowBloom\RowBloom\DataLoaders\DataLoaderContract`.
+
+Check [Support page](https://github.com/row-bloom/row-bloom/wiki/Support) for more details
+
+### `DataLoaderContract`
+
+...

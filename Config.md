@@ -1,4 +1,4 @@
-# General config
+## General config
 
 To set config either call `overrideConfig` to set a new `Config` object or `tapConfig` to access the internal `Config` object in a fluent way.
 

@@ -96,3 +96,7 @@ $rowBloom->setOptions(new Options(
 You can use your own implementation of `RowBloom\RowBloom\Renderers\RendererContract`, and either register it at the beginning of the process using `RowBloom\RowBloom\Support::registerRendererDriver` which is the recommended way or pass either the class name or instance using `setRenderer`.
 
 Check the [Support page](https://github.com/row-bloom/row-bloom/wiki/Support) for more details.
+
+### `RendererContract`
+
+...
