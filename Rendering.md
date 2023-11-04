@@ -62,7 +62,34 @@ We focus on the options that are available in the browser print UI.
 | `metadataCreator`     | `string`        | `null`   | ❌   | ✔️ | ❌                       |
 | `metadataSubject`     | `string`        | `null`   | ❌   | ✔️ | ❌                       |
 | `metadataKeywords`    | `string`        | `null`   | ❌   | ✔️ | ❌                       |
-|                       |                 |          |      |      |                          |
+
+To set options either call `overrideOptions` to set a new `Options` object or `tapOptions` to access the internal `Options` object in fluent way.
+
+```php
+use RowBloom\RowBloom\Options;
+use RowBloom\RowBloom\Types\Table;
+
+$rowBloom->tapOptions(function (Options $options) {
+    $options->perPage = 2;
+    $options->landscape = false;
+    $options->format = PaperFormat::FORMAT_A4;
+    $options->displayHeaderFooter = true;
+    $options->margin = '1 in';
+});
+```
+
+```php
+use RowBloom\RowBloom\Options;
+use RowBloom\RowBloom\Types\Table;
+
+$rowBloom->setOptions(new Options(
+    perPage: 2,
+    landscape: false,
+    format: PaperFormat::FORMAT_A4,
+    displayHeaderFooter: true,
+    margin: '1 in',
+));
+```
 
 ## Extending
 
